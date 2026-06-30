@@ -1,0 +1,6 @@
+{
+  "name": "ЛОР Центр",
+  "description": "Сучасна приватна отоларингологічна клініка для дітей та дорослих. Професійна діагностика, лікування та профілактика захворювань вуха, горла та носа.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
